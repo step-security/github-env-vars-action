@@ -1,0 +1,39 @@
+[[IgnoredVulns]]
+id = "GHSA-3jxr-9vmj-r5cp"
+reason = "brace-expansion is only a dev dependency (eslint/jest tooling); it is not part of the production dependencies or bundled into dist/index.js"
+
+[[IgnoredVulns]]
+id = "GHSA-6j4f-fj2g-mc7p"
+reason = "brace-expansion is only a dev dependency (eslint/jest tooling); it is not part of the production dependencies or bundled into dist/index.js"
+
+[[IgnoredVulns]]
+id = "GHSA-mh99-v99m-4gvg"
+reason = "brace-expansion is only a dev dependency (eslint/jest tooling); it is not part of the production dependencies or bundled into dist/index.js"
+
+[[IgnoredVulns]]
+id = "GHSA-q2hr-2g5m-vwhr"
+reason = "brace-expansion is only a dev dependency (eslint/jest tooling); it is not part of the production dependencies or bundled into dist/index.js"
+
+[[IgnoredVulns]]
+id = "GHSA-qhr7-859c-m2p7"
+reason = "brace-expansion is only a dev dependency (eslint/jest tooling); it is not part of the production dependencies or bundled into dist/index.js"
+
+[[IgnoredVulns]]
+id = "GHSA-rgw5-rvv9-x895"
+reason = "brace-expansion is only a dev dependency (eslint/jest tooling); it is not part of the production dependencies or bundled into dist/index.js"
+
+[[IgnoredVulns]]
+id = "GHSA-3g3m-2fjr-6pw4"
+reason = "glob is only a dev dependency (eslint/jest tooling); it is not part of the production dependencies or bundled into dist/index.js"
+
+[[IgnoredVulns]]
+id = "GHSA-qxr8-q827-836c"
+reason = "glob is only a dev dependency (eslint/jest tooling); it is not part of the production dependencies or bundled into dist/index.js"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "minimatch is only a dev dependency (eslint/jest tooling); it is not part of the production dependencies or bundled into dist/index.js"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "minimatch is only a dev dependency (eslint/jest tooling); it is not part of the production dependencies or bundled into dist/index.js"
