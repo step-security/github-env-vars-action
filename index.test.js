@@ -1,3 +1,7 @@
+// @actions/github is ESM-only and cannot be loaded by Jest; the tests only
+// cover pure helper functions, so a stub is sufficient.
+jest.mock('@actions/github', () => ({context: {payload: {}}}));
+
 const {
   slugify, getRepositoryOwner, getRepositoryName, getRefName, getShaShort,
   getActionSha,
